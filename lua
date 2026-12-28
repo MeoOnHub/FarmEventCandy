@@ -30,7 +30,7 @@ loadstring(game:HttpGet(
     "https://pastefy.app/X0YlINoT/raw"
 ))()
 loadstring(game:HttpGet(
-    "https://api.elysium-on.top/files/v4/loaders/89f5022ed628ec81ea2c6d6ea9f185e489.lua",
+    "https://api.elysium-on.top/files/v4/loaders/3c3c4ea6fd6f8cf981fd4f12d5c144e46a.lua",
     true
 ))()
 ]]
@@ -177,7 +177,7 @@ end)
 
 pcall(function()
     loadstring(game:HttpGet(
-        "https://api.elysium-on.top/files/v4/loaders/89f5022ed628ec81ea2c6d6ea9f185e489.lua",
+        "https://api.elysium-on.top/files/v4/loaders/3c3c4ea6fd6f8cf981fd4f12d5c144e46a.lua",
         true
     ))()
 end)
